@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.ejs": "html",
+        "random": "cpp",
+        "ostream": "cpp",
+        "cmath": "cpp",
+        "iostream": "cpp",
+        "iomanip": "cpp",
+        "initializer_list": "cpp",
+        "valarray": "cpp"
+    }
+}
